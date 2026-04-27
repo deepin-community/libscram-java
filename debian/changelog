@@ -1,3 +1,9 @@
+libscram-java (2.1-1+deepin) unstable; urgency=medium
+
+  * Fix CVE-2025-59432: timing side-channel in SCRAM authentication.
+
+ -- deepin-ci-robot <packages@deepin.org>  Mon, 27 Apr 2026 19:34:34 +0800
+
 libscram-java (2.1-1) unstable; urgency=medium
 
   * New upstream version 2.1.

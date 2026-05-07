@@ -1,3 +1,27 @@
+libscram-java (3.2-1) unstable; urgency=medium
+
+  * New upstream version 3.2.
+  * Fixes timing attacks. (Closes: #1116054, CVE-2025-59432)
+
+ -- Christoph Berg <myon@debian.org>  Tue, 23 Sep 2025 18:13:50 +0200
+
+libscram-java (3.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Debian Janitor ]
+  * Remove unnecessary get-orig-source-target.
+
+  [ Emmanuel Bourg ]
+  * New upstream release
+    - Updated the Maven build
+    - Depend on libstringprep-java (>= 2.1)
+    - libscram-java 3.1 breaks libpostgresql-jdbc-java (<< 42.7.5)
+  * Enabled the unit tests
+  * Standards-Version updated to 4.7.0
+
+ -- Emmanuel Bourg <ebourg@apache.org>  Mon, 10 Feb 2025 09:43:11 +0100
+
 libscram-java (2.1-1) unstable; urgency=medium
 
   * New upstream version 2.1.

@@ -26,5 +26,6 @@
 #     Empty by default. [mh_install]
 #
 pom.xml --has-package-version
-common/pom.xml --has-package-version --usj-name=scram-common
-client/pom.xml --has-package-version --usj-name=scram-client
+scram-common/pom.xml --has-package-version --usj-name=scram-common
+scram-client/pom.xml --has-package-version --usj-name=scram-client
+scram-parent/pom.xml --has-package-version
